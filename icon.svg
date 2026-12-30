@@ -1,25 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="BitBee Studio Logo">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#171B24"/>
-      <stop offset="100%" stop-color="#0E1117"/>
-    </linearGradient>
-    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFD166"/>
-      <stop offset="100%" stop-color="#F5B731"/>
-    </linearGradient>
-  </defs>
-  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#bgGrad)" stroke="#F5B731" stroke-width="5" stroke-opacity="0.72"/>
-  <polygon points="128,36 206,81 206,175 128,220 50,175 50,81" fill="none" stroke="url(#goldGrad)" stroke-width="9" stroke-linejoin="round"/>
-  <polygon points="128,58 187,92 187,164 128,198 69,164 69,92" fill="#1F2430"/>
-  <!-- Minimalist geometric wings -->
-  <path d="M126 112 C98 76, 72 90, 86 118 C92 129, 108 128, 126 122 Z" fill="#F4F6F8" fill-opacity="0.92"/>
-  <path d="M130 112 C158 76, 184 90, 170 118 C164 129, 148 128, 130 122 Z" fill="#FFD166" fill-opacity="0.92"/>
-  <!-- Geometric body with clean amber/graphite stripes -->
-  <rect x="108" y="106" width="40" height="66" rx="20" fill="url(#goldGrad)"/>
-  <rect x="109" y="126" width="38" height="9" fill="#12151C"/>
-  <rect x="111" y="145" width="34" height="9" fill="#12151C"/>
-  <!-- Digital bit node accent -->
-  <rect x="174" y="54" width="16" height="16" rx="4" fill="#F5B731"/>
-  <rect x="194" y="42" width="10" height="10" rx="2.5" fill="#5AA2D6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1280" width="1280" height="1280" role="img" aria-label="BitBee Studio">
+  <title>BitBee Studio</title>
+  <rect x="0" y="0" width="1280" height="1280" rx="240" fill="#0C0E13" />
+  <g transform="translate(-384.000, -211.500)">
+    <g id="isotipo">
+
+    
+    <g id="hex-top">
+      <polygon points="577,582 1024,326 1024,376 621,607" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="621,607 1024,376 1024,427 665,632" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1024,326 1249,455 1249,501 1241,501 1024,376" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1024,376 1241,501 1205,501 1205,531 1024,427" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="577,582 621,607 621,718 577,743" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="621,607 665,632 665,693 621,718" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+    </g>
+
+    
+    <g id="pixels">
+      <rect x="1271" y="330" width="59" height="59" fill="#F2B402" />
+      <rect x="1330" y="389" width="78" height="78" fill="#F3F4F6" />
+    </g>
+
+    
+    <g id="hex-top-right">
+      <polygon points="1330,502 1471,582 1427,607 1315,543 1330,543" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1315,543 1427,607 1383,632 1280,574 1280,543" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1471,582 1471,743 1427,718 1427,607" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1427,607 1427,718 1383,693 1383,632" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+    </g>
+
+    
+    <g id="hex-bottom">
+      <polygon points="577,968 621,993 621,1095 577,1121" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="621,993 665,1018 665,1070 621,1095" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="665,1070 1024,1275 1024,1326 621,1095" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="621,1095 1024,1326 1024,1377 577,1121" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1383,1070 1024,1275 1024,1326 1427,1095" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1427,1095 1024,1326 1024,1377 1471,1121" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1471,968 1427,993 1427,1095 1471,1121" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1427,993 1383,1018 1383,1070 1427,1095" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+    </g>
+
+    
+    <g id="bracket-left">
+      <polygon points="508,856 508,827 783,668 748,736 540,856" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="540,856 748,736 783,761 619,856" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="783,668 783,761 748,736" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="540,856 619,856 783,951 748,976" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="508,856 540,856 748,976 783,1044 508,885" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="783,951 783,1044 748,976" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+    </g>
+
+    
+    <g id="bracket-right">
+      <polygon points="1540,856 1540,827 1265,668 1300,736 1508,856" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1508,856 1300,736 1265,761 1429,856" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1265,668 1265,761 1300,736" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1508,856 1429,856 1265,951 1300,976" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1540,856 1508,856 1300,976 1265,1044 1540,885" fill="#CDD4DF" stroke="#CDD4DF" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="1265,951 1265,1044 1300,976" fill="#F3F4F6" stroke="#F3F4F6" stroke-width="1.2" stroke-linejoin="round" />
+    </g>
+
+    
+    <g id="bee-core">
+      
+      <g id="bee-head">
+        <polygon points="1024,532 874,617 927,645 1024,590" fill="#F7C746" stroke="#F7C746" stroke-width="1.2" stroke-linejoin="round" />
+        <polygon points="1024,532 1174,617 1121,645 1097,689 951,689 927,645 1024,590" fill="#F2B402" stroke="#F2B402" stroke-width="1.2" stroke-linejoin="round" />
+        <polygon points="874,617 927,645 951,689 927,741 874,689" fill="#E59F02" stroke="#E59F02" stroke-width="1.2" stroke-linejoin="round" />
+        <polygon points="951,689 1097,689 1121,741 927,741" fill="#D88A02" stroke="#D88A02" stroke-width="1.2" stroke-linejoin="round" />
+        <polygon points="1174,617 1174,689 1121,741 1097,689 1121,645" fill="#D88A02" stroke="#D88A02" stroke-width="1.2" stroke-linejoin="round" />
+      </g>
+
+      
+      <g id="bee-thorax">
+        <polygon points="896,803 1152,803 1135,855 913,855" fill="#F7C746" stroke="#F7C746" stroke-width="1.2" stroke-linejoin="round" />
+        <polygon points="896,803 913,855 864,907 847,855" fill="#F2B402" stroke="#F2B402" stroke-width="1.2" stroke-linejoin="round" />
+        <polygon points="1152,803 1201,855 1184,907 1135,855" fill="#F2B402" stroke="#F2B402" stroke-width="1.2" stroke-linejoin="round" />
+        <polygon points="913,855 1135,855 1184,907 864,907" fill="#D88A02" stroke="#D88A02" stroke-width="1.2" stroke-linejoin="round" />
+      </g>
+
+      
+      <g id="bee-abdomen">
+        <polygon points="881,968 1167,968 1106,1020 942,1020" fill="#F7C746" stroke="#F7C746" stroke-width="1.2" stroke-linejoin="round" />
+        <polygon points="881,968 942,1020 1106,1020 1024,1074 1024,1198 981,1108 909,1063" fill="#F2B402" stroke="#F2B402" stroke-width="1.2" stroke-linejoin="round" />
+        <polygon points="1167,968 1139,1063 1067,1108 1024,1198 1024,1074 1106,1020" fill="#D88A02" stroke="#D88A02" stroke-width="1.2" stroke-linejoin="round" />
+      </g>
+    </g>
+
+  </g>
+
+  
+  
+  </g>
 </svg>
