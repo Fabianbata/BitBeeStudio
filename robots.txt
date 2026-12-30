@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://bitbeestudio.com/sitemap.xml
+Sitemap: https://bitbeestudio.com/pagiro/sitemap.xml
