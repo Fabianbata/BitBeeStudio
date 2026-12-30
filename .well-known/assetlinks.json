@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.pagiro.reader",
+      "sha256_cert_fingerprints": [
+        "FC:BB:8A:5A:3C:C8:A4:2B:CD:2F:EF:E9:15:A3:E5:06:76:71:81:A1:AC:01:EF:97:34:12:21:FC:21:58:4A:AF"
+      ]
+    }
+  }
+]
