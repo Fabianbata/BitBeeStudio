@@ -1,28 +1,26 @@
 # BitBee Studio
 
-> Independent Android app studio building fast, private, zero-ad, local-first native Kotlin apps with user-owned Google Drive backup.
+> Independent Android & web engineering studio building zero-ad, local-first native Kotlin apps and 99+ Core Web Vitals SEO/GEO websites.
 
-## Studio Overview
-- Website: https://bitbeestudio.com/
+## Key URLs
+- Studio Home: https://bitbeestudio.com/
+- Projects & Roadmap: https://bitbeestudio.com/projects/
+- Custom App, Web & SEO Services (B2B): https://bitbeestudio.com/services/
 - Privacy Policy: https://bitbeestudio.com/privacy.html
-- Contact: support@bitbeestudio.com / fabian@fabianbata.it
-- Founder / Data Controller: Fabian Antonio Bata Barrios (https://fabianbata.it/)
-- Technology: Native Android (Kotlin, Jetpack Compose, Material 3, Room, pure AMOLED themes)
-- Languages: EN, ES, IT, PT-BR, FR, DE, JA, KO, RU, ZH-CN
+- Flagship App (Pagiro): https://bitbeestudio.com/pagiro/
 
-## Live App
-- **Pagiro** (`app.pagiro.reader`) — https://bitbeestudio.com/pagiro/
-  - Google Play: https://play.google.com/store/apps/details?id=app.pagiro.reader
-  - Local-first ebook reader (10 formats: EPUB, PDF, MOBI, FB2, DOCX, RTF, HTML, MD, CBZ, TXT) and offline TTS audiobook player with automatic book-language voice switching, pronunciation dictionary, real EPUB/PDF cover embedding, Google Drive sync, social quote cards, and zero-spoiler book clubs.
-  - Pricing: Free (zero ads) + 7-day Pro trial with Google + optional lifetime Pro (€9.99 one-time).
+## Contact & Identity
+- Founder & Data Controller: Fabian Antonio Bata Barrios (https://fabianbata.it/)
+- Inquiries: support@bitbeestudio.com | Privacy: privacy@bitbeestudio.com
+- Languages Supported: EN, ES, IT, PT-BR, FR, DE, JA, KO, RU, ZH-CN
 
-## Apps in Active Development (Wave 1)
-1. **Minimalist Focus Launcher** — OLED distraction-free Android home screen, mindful breathing pause before addictive apps, scheduled app blocking, Pomodoro focus timer, reclaimed screen-time stats.
-2. **Gym Tracker & TTS HIIT Timer** — One-handed progressive overload strength logger (PRs, 1RM, plate calculator, muscle map) fused with offline TTS voice-guided HIIT/Tabata/EMOM timers with Spotify audio ducking.
-3. **Intermittent Fasting & Hydration** — Private circular fasting timers (14:10, 16:8, 18:6, 20:4, OMAD), real-time metabolic stages, home-screen widgets, water and weight trends, user-owned Google Drive backup.
+## Wing A — Proprietary Zero-Ad Android Products
+1. **Pagiro** (`app.pagiro.reader`) — Live flagship ebook reader (10 formats: EPUB, PDF, MOBI, FB2, DOCX, RTF, HTML, MD, CBZ, TXT) & offline TTS audiobook player. Automatic book-language voice switching, pronunciation dictionary, real cover embedding, Google Drive sync, 5-color quote cards, zero-spoiler community. Pricing: €0 free (zero ads) + 7-day Pro trial + €9.99 one-time lifetime Pro.
+2. **Minimalist Focus Launcher** (Wave 1) — OLED distraction-free home screen, 3-second Mindful Pause before addictive apps, scheduled app blocking, Pomodoro focus mode, reclaimed screen-time stats.
+3. **Gym Tracker & Voice TTS HIIT Timer** (Wave 1) — One-handed progressive overload strength logger (PRs, 1RM, plate calculator, rest timer) fused with offline TTS voice-guided HIIT/Tabata/EMOM timers with Spotify audio ducking.
+4. **Intermittent Fasting & Hydration** (Wave 1) — Private circular timers (14:10, 16:8, 18:6, 20:4, OMAD), real-time metabolic stages, home widgets, water & weight tracking, user-owned Google Drive backup.
 
-## Core Principles
-- 0% invasive ads on free tiers
-- 100% local-first privacy + user-owned Google Drive backup (`drive.file` scope)
-- Fair, transparent pricing without overpriced annual traps
-- Full 10-language native localization from launch
+## Wing B — Custom Client Engineering Services (B2B)
+- **Native Android App Development:** Kotlin, Jetpack Compose, Room offline-first, Google Drive (`drive.file`), Play Billing, MediaSession/TTS, 10-language launch readiness.
+- **99+ Core Web Vitals Websites:** Static-first semantic HTML/Astro, sub-95 kB image budgets, GDPR Consent Mode v2, clean GTM event instrumentation.
+- **Technical SEO & AI/GEO Architecture:** Single-H2 hierarchy, hreflang clusters, rich JSON-LD schema (`Organization`, `SoftwareApplication`, `ProfessionalService`, `FAQPage`), and `llms.txt` discovery.
