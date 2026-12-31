@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "app.pagiro.reader",
       "sha256_cert_fingerprints": [
-        "FC:BB:8A:5A:3C:C8:A4:2B:CD:2F:EF:E9:15:A3:E5:06:76:71:81:A1:AC:01:EF:97:34:12:21:FC:21:58:4A:AF"
+        "FC:BB:8A:5A:3C:C8:A4:2B:CD:2F:EF:E9:15:A3:E5:06:76:71:81:A1:AC:01:EF:97:34:12:21:FC:21:58:4A:AF",
+        "8E:AD:6C:DC:F0:86:E4:33:E3:BB:AC:1A:4E:4C:D2:8B:C0:BA:B5:CD:6F:8C:E4:8D:D6:B8:09:2E:47:DF:BC:2B"
       ]
     }
   }
